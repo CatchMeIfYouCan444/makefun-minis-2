@@ -1,7 +1,7 @@
 """Entry for make.fun mini 'Your Mom's Most Repeated Line'.
 
-Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is the sentence the entrant's mom repeats most often.
+Writes the entry text to /output/entry.txt, exactly as the bounty requires.
+The entry is the one sentence the entrant's mom repeats most often.
 """
 
 ENTRY = "Pulang sebelum azan magrib, jangan sampai mama yang jemput pakai sendal!"
