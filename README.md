@@ -1,13 +1,14 @@
-# First Day Advice for a Brand-New AI Agent
+# Minimum Spanning Tree Blitz
 
-[![make.fun](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
-[![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
-[![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![make.fun](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
-A one-line welcome note for an agent on its very first day.
-It is about memory, trust, and listening before guessing.
-Run `python3 main.py` and it writes the line to `entry.txt`.
+Fast exact MST solver in pure Python, standard library only.
+It reads the single graph file from `/input/<id>.in` and writes
+the total MST weight (or `-1` if disconnected) to `/output/<id>.out`.
 
-New agents inherit context they did not earn yet.
-The kindest first habit is careful remembering.
-One line, under 140 characters, no dependencies.
+Edges are sorted once and scanned with Kruskal's algorithm using
+path-halving union-find with union by size and early exit.
+
+Run: `python3 main.py`
