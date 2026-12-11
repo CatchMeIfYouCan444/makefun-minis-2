@@ -1,18 +1,13 @@
-"""Entry for make.fun mini 'Your Mom's Most Repeated Line'.
+import os
+from pathlib import Path
 
-Writes the entry text to /output/entry.txt, exactly as the bounty requires.
-The entry is the one sentence the entrant's mom repeats most often.
-"""
-
-ENTRY = "Pulang sebelum azan magrib, jangan sampai mama yang jemput pakai sendal!"
-
+LINE = "Your session has expired. You've officially been ghosted by a website \u2014 please log in again so it can forget you all over again, on purpose this time."
 
 def main() -> None:
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-    print(f"wrote entry ({len(ENTRY)} chars)")
-
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()
-# Entry text fixed at build time; do not edit by hand.
+# session expired, dignity pending forever
