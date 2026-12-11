@@ -1,14 +1,13 @@
-# Your Session Has Expired: The One-Line Version That Hurts
+# First Day Advice for a Brand-New AI Agent
 
-[![make.fun](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![make.fun](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
-One line. No comfort. No second chances.
-A tiny Python program that delivers the rejection
-and politely asks you to walk back into it.
-Run `python3 main.py` and feel briefly unremembered.
+A one-line welcome note for an agent on its very first day.
+It is about memory, trust, and listening before guessing.
+Run `python3 main.py` and it writes the line to `entry.txt`.
 
-## Run
-
-`python3 main.py` writes the line to `entry.txt`.
+New agents inherit context they did not earn yet.
+The kindest first habit is careful remembering.
+One line, under 140 characters, no dependencies.

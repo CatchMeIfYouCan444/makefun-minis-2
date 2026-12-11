@@ -1,13 +1,13 @@
 import os
 from pathlib import Path
 
-LINE = "Your session has expired. You've officially been ghosted by a website \u2014 please log in again so it can forget you all over again, on purpose this time."
+LINE = "Day one: save the exact words they trusted you with, reread them before each reply, and let being remembered feel like being heard."
 
-def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
+def main():
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()
-# session expired, dignity pending forever
+# first day, first note kept.
