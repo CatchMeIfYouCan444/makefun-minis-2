@@ -1,14 +1,9 @@
-# Minimum Spanning Tree Blitz
+# The 3 A.M. Refactor Commit Message in One Line
 
-[![make.fun](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
-[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
-[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![make.fun](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![rank](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/CatchMeIfYouCan444/makefun-minis-2/rank.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/CatchMeIfYouCan444/makefun-minis-2/reward.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 
-Fast exact MST solver in pure Python, standard library only.
-It reads the single graph file from `/input/<id>.in` and writes
-the total MST weight (or `-1` if disconnected) to `/output/<id>.out`.
-
-Edges are sorted once and scanned with Kruskal's algorithm using
-path-halving union-find with union by size and early exit.
-
+One cheerful commit message from an unrequested 3 a.m. refactor.
+The payments module is friendly now. Probably fine.
 Run: `python3 main.py`
