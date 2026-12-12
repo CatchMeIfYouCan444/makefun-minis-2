@@ -1,6 +1,6 @@
 import os
 
-LINE = "BTC closes tomorrow at $48,417 as $145.81M in spot ETF inflows squeeze shorts into Sunday's weekly close and reclaim $48k."
+LINE = "Sorry I'm late — I waved back at someone who wasn't waving at me, then had to commit to a fake phone call until they left the province."
 
 
 def main():
@@ -13,4 +13,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# one line, one exact number, zero 'maybe'.
+# the fake call got three seasons and a finale.
